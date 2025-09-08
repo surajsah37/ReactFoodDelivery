@@ -1,0 +1,63 @@
+.navbar{
+  padding:20px,0px;
+  Display:flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar .logo
+{
+width: 150px;
+}
+.navbar-menu{
+  display: flex;
+  list-style:none;
+  gap:30px;
+  color: green;
+  font-size: 18px;
+  text-decoration: none;
+
+}
+
+.navbar-right{
+  display:flex;
+  align-items:center;
+  gap:70px;
+}
+
+.navbar-search-icon{
+  padding-left: 75px;
+}
+.navbar button{
+  padding:10px 30px;
+  background:transparent;
+  font-size:16px;
+  color:red;
+  border:1px solid black;
+  padding:10px,30px;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.5s;
+}
+.navbar button:hover{
+  background-color: aqua;
+}
+.navbar .active{
+  padding-buttom:2px;
+  border-bottom:2px solid #499579;
+}
+.navbar li{
+  cursor:pointer;
+}
+.navbar-search-icon{
+  position:relative;
+}
+.navbar-search-icon .dot{
+position:absolute;
+min-width: 10px;
+min-height: 10px;
+background-color:tomato;
+border-radius: 5px;
+top:-8px;
+right:-8px;
+}
